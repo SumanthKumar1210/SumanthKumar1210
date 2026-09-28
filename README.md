@@ -23,7 +23,7 @@ I build production-oriented AI systems combining **LLMs, Agentic AI, RAG, Machin
 
 ### AI / Machine Learning
 
-`Python` `PyTorch` `Scikit-learn` `Machine Learning`  
+`Python` C++ `PyTorch` `Scikit-learn` `Machine Learning`  
 `Generative AI` `LLMs` `RAG` `Embeddings` `Vector Search`  
 `Agentic AI` `Multi-Agent Systems` `Prompt Engineering`
 
